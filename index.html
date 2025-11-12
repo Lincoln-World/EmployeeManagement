@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Directory Manager - Dashboard</title>
+    <link rel="stylesheet" href="assets/bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="mb-5">
+    <nav class="navbar navbar-expand-lg navbar-dark text-light fixed-top container">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">EDM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">DashBoard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="employees.html">Employees</a></li>
+                    <li class="nav-item"><a class="nav-link" href="add-employee.html">Add Employee</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <div class="container mt-5">
+        <h1 class="mb-4">Dashboard</h1>
+        <div id="loading" class="text-center">
+            <div class="spinner-border" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+        <div id="dashboard-content" style="display: none;">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Total Employees</h5>
+                            <h3 class="card-text fs-1" id="total-employees">0</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Total Departments</h5>
+                            <h3 class="card-text fs-1" id="total-departments">0</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4">
+                <h5>Recently Added Employees</h5>
+                <ul id="recent-employees" class="list-group"></ul>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="mt-5 text-white text-center py-3 ">
+    <p>&copy; 2025 LincolnGraphics. All rights reserved.</p>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="assets/bootstrap-5.3.7-dist/js/bootstrap.min.js"></script>
+    <script src="assets/js/index.js"></script>
+</body>
+</html>

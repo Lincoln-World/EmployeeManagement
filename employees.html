@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Directory Manager - Employees</title>
+    <link rel="stylesheet" href="assets/bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="mb-5">
+        <nav class="navbar navbar-expand-lg navbar-dark text-light fixed-top container">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">EDM</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">DashBoard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Employees</a></li>
+                        <li class="nav-item"><a class="nav-link" href="add-employee.html">Add Employee</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container mt-5">
+            <h1 class="mb-4">Employees</h1>
+            <input type="text" id="search" class="form-control mb-3" placeholder="Search by name, email, or department">
+            <div id="alert-container"></div>
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Email</th>
+                            <th>Age</th>
+                            <th>Department</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="employee-table"></tbody>
+                </table>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="mt-5 text-white text-center py-3 ">
+        <p>&copy; 2025 LincolnGraphics. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="assets/bootstrap-5.3.7-dist/js/bootstrap.min.js"></script>
+    <script src="assets/js/employees.js"></script>
+</body>
+</html>

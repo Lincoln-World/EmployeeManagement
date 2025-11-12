@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Directory Manager - Employee Details</title>
+    <link rel="stylesheet" href="assets/bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="mb-4">Employee Details</h1>
+        <div id="alert-container"></div>
+        <div class="card">
+            <div class="card-body">
+                <img id="photo" class="img-fluid mb-3" alt="Employee Photo" style="max-width: 200px;">
+                <p><strong>First Name:</strong> <span id="firstName"></span></p>
+                <p><strong>Last Name:</strong> <span id="lastName"></span></p>
+                <p><strong>Email:</strong> <span id="email"></span></p>
+                <p><strong>Phone:</strong> <span id="phone"></span></p>
+                <p><strong>Age:</strong> <span id="age"></span></p>
+                <p><strong>Gender:</strong> <span id="gender"></span></p>
+                <p><strong>Department:</strong> <span id="department"></span></p>
+                <p><strong>Title:</strong> <span id="title"></span></p>
+            </div>
+        </div>
+        <div class="mt-3">
+            <button class="btn"><a href="employees.html"> <- </a></button>
+            <button class="btn"><a href="edit-employee.html?id=" id="edit-btn" >Edit Employee</a></button>
+
+            <button id="delete-btn" class="btn"><a href="employees.html">Delete Employee</a></button>
+        </div>
+
+        <div class="mt-5 text-white text-center py-3 mb-0">
+            <p>&copy; 2025 LincolnGraphics. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="assets/bootstrap-5.3.7-dist/js/bootstrap.min.js"></script>
+    <script src="assets/js/employee-details.js"></script>
+</body>
+</html>
